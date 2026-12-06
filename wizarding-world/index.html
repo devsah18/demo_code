@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An unofficial Hogwarts-inspired wizarding world experience.">
+<title>The Wizarding World | Hogwarts Experience</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+:root{--bg:#090d18;--panel:#172131;--gold:#c5a45e;--cream:#e9dfc5;--muted:#c5bba5}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font:19px 'Cormorant Garamond',Georgia,serif}
+nav{position:sticky;top:0;z-index:10;background:#090d18f5;border-bottom:1px solid #8b7141;padding:14px 8px;text-align:center}
+nav a{display:inline-block;color:#d7bd78;text-decoration:none;font:12px Cinzel,serif;margin:4px 9px;padding:5px}
+nav a:hover{color:white}
+.hero{min-height:88vh;display:grid;place-content:center;text-align:center;padding:50px 20px;background:linear-gradient(#05081188,#050811ed),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1800') center/cover}
+.logo{font:clamp(32px,6vw,68px) Cinzel,serif;letter-spacing:4px;color:#d8b96b;text-shadow:0 0 25px #b18b36}
+.subtitle{font-size:25px;margin-top:20px;color:#e8d9b2;font-style:italic}
+.hero p{margin-top:22px}
+.button{display:inline-block;margin:35px auto 0;padding:13px 30px;border:1px solid var(--gold);color:#e9d59e;text-decoration:none;font:13px Cinzel,serif}
+.button:hover{background:var(--gold);color:#090d18}
+section{padding:82px 8%;border-bottom:1px solid #574729;scroll-margin-top:65px}
+.section-title{text-align:center;color:#d4b56c;font:clamp(25px,4vw,36px) Cinzel,serif;margin-bottom:18px}
+.section-description{text-align:center;max-width:760px;margin:0 auto 42px;color:var(--muted)}
+h3{font:18px Cinzel,serif;color:#d5b66c;margin-bottom:13px}
+p{line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:linear-gradient(145deg,#1b2435,#111827);border:1px solid #79633b;padding:25px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#e1c078;box-shadow:0 0 20px #c5a45e22}
+.card p{color:#c7c0b0}
+.symbol{font-size:38px;margin-bottom:12px}
+.gryffindor{border-top:4px solid #9b1c2d}.slytherin{border-top:4px solid #27734f}.ravenclaw{border-top:4px solid #345b9b}.hufflepuff{border-top:4px solid #d2a72e}
+form{max-width:760px;margin:auto;background:var(--panel);padding:30px;border:1px solid #8b7141}
+.question{margin-bottom:25px}.question label{display:block;margin:10px 0;color:#ded2b5}
+input[type=radio]{accent-color:var(--gold);margin-right:8px}
+input[type=text],select{width:100%;padding:12px;background:#0d1523;border:1px solid #927744;color:white;margin:9px 0 18px;font:16px Georgia}
+button{padding:13px 25px;background:#b59650;color:#101522;border:0;font:13px Cinzel,serif;cursor:pointer}
+.note{font-size:16px;color:#b9ad94;margin-top:18px}
+.map-box{background:linear-gradient(#160f0a99,#160f0acc),url('https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=1400') center/cover;padding:45px 20px;border:2px solid #a88b4a;text-align:center}
+.map-location{display:inline-block;background:#140f0acc;padding:13px 19px;margin:9px;border:1px solid var(--gold);color:#f0dfb5}
+table{width:100%;border-collapse:collapse;background:#151e2d;margin-top:20px}
+th,td{border:1px solid #665638;padding:13px;text-align:left}
+th{color:#e0c37d;font:13px Cinzel,serif;background:#202c3c}
+footer{text-align:center;padding:38px 18px;background:#060a12;color:#a99b7d}
+footer h2{font:22px Cinzel,serif;color:#c9a95f;margin-bottom:12px}
+footer a{color:#d4b56c}
+@media(max-width:650px){nav a{font-size:10px;margin:2px 4px}section{padding:60px 5%}.hero{min-height:78vh}form{padding:20px}table{font-size:14px}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="#home">HOME</a><a href="#houses">HOUSES</a><a href="#sorting">SORTING HAT</a><a href="#map">MAP</a><a href="#spells">SPELLS</a><a href="#potions">POTIONS</a><a href="#dashboard">DASHBOARD</a>
+</nav>
+<header class="hero" id="home"><div><h1 class="logo">THE WIZARDING WORLD</h1><p class="subtitle">“Hogwarts is waiting for you...”</p><p>A world of magic, mystery, courage and friendship.</p><a class="button" href="#sorting">BEGIN YOUR JOURNEY</a></div></header>
+<main>
+<section id="houses"><h2 class="section-title">THE FOUR HOUSES</h2><p class="section-description">Four houses. Four different qualities. One magical home. Discover the legacy of Hogwarts.</p><div class="grid">
+<article class="card gryffindor"><div class="symbol">🦁</div><h3>GRYFFINDOR</h3><p>Where dwell the brave at heart. Courage, bravery and determination define this house.</p></article>
+<article class="card slytherin"><div class="symbol">🐍</div><h3>SLYTHERIN</h3><p>Where cunning and ambition thrive. Resourcefulness, leadership and determination.</p></article>
+<article class="card ravenclaw"><div class="symbol">🦅</div><h3>RAVENCLAW</h3><p>Where intelligence and wisdom are treasured. Creativity, curiosity and learning.</p></article>
+<article class="card hufflepuff"><div class="symbol">🦡</div><h3>HUFFLEPUFF</h3><p>Where loyalty and patience matter. Kindness, fairness and dedication.</p></article>
+</div></section>
+<section id="sorting"><h2 class="section-title">🎩 THE SORTING HAT</h2><p class="section-description">The Sorting Hat sees qualities that even you might not know. Answer the questions and imagine where you belong.</p><form>
+<div class="question"><h3>1. Which quality describes you?</h3><label><input type="radio" name="q1"> Courage</label><label><input type="radio" name="q1"> Ambition</label><label><input type="radio" name="q1"> Intelligence</label><label><input type="radio" name="q1"> Loyalty</label></div>
+<div class="question"><h3>2. What would you do when facing danger?</h3><label><input type="radio" name="q2"> Face it bravely</label><label><input type="radio" name="q2"> Make a clever plan</label><label><input type="radio" name="q2"> Analyse the situation</label><label><input type="radio" name="q2"> Protect my friends</label></div>
+<div class="question"><h3>3. What matters most to you?</h3><label><input type="radio" name="q3"> Bravery</label><label><input type="radio" name="q3"> Success</label><label><input type="radio" name="q3"> Knowledge</label><label><input type="radio" name="q3"> Friendship</label></div>
+<div class="question"><h3>4. Choose a magical object.</h3><label><input type="radio" name="q4"> Sword</label><label><input type="radio" name="q4"> Powerful ring</label><label><input type="radio" name="q4"> Ancient book</label><label><input type="radio" name="q4"> Magical cloak</label></div>
+<button type="submit">SUBMIT ANSWERS</button><p class="note">Visual questionnaire only. Automatic house selection can be added with JavaScript later.</p></form></section>
+<section id="map"><h2 class="section-title">🗺️ MARAUDER'S MAP</h2><p class="section-description">I solemnly swear that I am up to no good. Explore the mysterious corners of Hogwarts.</p><div class="map-box"><h3>THE HOGWARTS GROUNDS</h3><div class="map-location">🏰 Great Hall</div><div class="map-location">📚 Library</div><div class="map-location">🧙 Gryffindor Tower</div><div class="map-location">🌲 Forbidden Forest</div><div class="map-location">⚗️ Potions Classroom</div><div class="map-location">🏆 Quidditch Pitch</div><div class="map-location">🚂 Hogsmeade Station</div><p style="margin-top:22px">Hogwarts holds countless secrets. Not every passage appears on an ordinary map.</p></div></section>
+<section id="spells"><h2 class="section-title">✨ THE SPELL LIBRARY</h2><p class="section-description">Knowledge is the most powerful magic. Explore famous spells from the wizarding world.</p><table><thead><tr><th>Spell</th><th>Effect</th><th>Category</th></tr></thead><tbody>
+<tr><td>Accio</td><td>Summons an object</td><td>Charm</td></tr><tr><td>Lumos</td><td>Creates light</td><td>Charm</td></tr><tr><td>Expelliarmus</td><td>Disarms an opponent</td><td>Defensive</td></tr><tr><td>Wingardium Leviosa</td><td>Makes objects levitate</td><td>Charm</td></tr><tr><td>Expecto Patronum</td><td>Conjures a Patronus</td><td>Defensive</td></tr><tr><td>Reparo</td><td>Repairs broken objects</td><td>Charm</td></tr><tr><td>Protego</td><td>Creates a protective shield</td><td>Defensive</td></tr></tbody></table></section>
+<section id="potions"><h2 class="section-title">🧪 THE POTION LAB</h2><p class="section-description">Welcome to the Potions Classroom. Learn about extraordinary magical mixtures.</p><div class="grid">
+<article class="card"><div class="symbol">🧪</div><h3>POLYJUICE POTION</h3><p>Allows the drinker to assume another person's appearance.</p><p><b>Difficulty:</b> Advanced</p></article>
+<article class="card"><div class="symbol">🍀</div><h3>FELIX FELICIS</h3><p>A potion that temporarily grants extraordinary good luck.</p><p><b>Difficulty:</b> Advanced</p></article>
+<article class="card"><div class="symbol">💗</div><h3>AMORTENTIA</h3><p>A powerful love potion that causes intense infatuation.</p><p><b>Difficulty:</b> Advanced</p></article>
+<article class="card"><div class="symbol">✨</div><h3>WIGGENWELD POTION</h3><p>A healing potion used to restore strength and health.</p><p><b>Difficulty:</b> Beginner</p></article></div></section>
+<section id="dashboard"><h2 class="section-title">🏰 STUDENT DASHBOARD</h2><p class="section-description">Every great wizard begins as a student. Create your Hogwarts student profile.</p><form><h3>STUDENT INFORMATION</h3><label for="student">Student Name</label><input id="student" type="text" placeholder="Enter your wizard name"><label for="year">Year of Study</label><select id="year"><option>First Year</option><option>Second Year</option><option>Third Year</option><option>Fourth Year</option><option>Fifth Year</option><option>Sixth Year</option><option>Seventh Year</option></select><label for="house">Choose Your House</label><select id="house"><option>Gryffindor</option><option>Slytherin</option><option>Ravenclaw</option><option>Hufflepuff</option></select><button type="submit">SAVE PROFILE</button><p class="note">This form is a visual prototype. It does not save information yet.</p></form><br><br><h3 style="text-align:center">YOUR MAGICAL MISSIONS</h3><div class="grid">
+<article class="card"><h3>📖 Learn 10 Spells</h3><p>Expand your magical knowledge.</p></article><article class="card"><h3>🧪 Study 5 Potions</h3><p>Master the art of potion making.</p></article><article class="card"><h3>🗺️ Explore Hogwarts</h3><p>Discover the secrets of the castle.</p></article><article class="card"><h3>🎩 Complete Sorting</h3><p>Discover your Hogwarts house.</p></article></div></section>
+</main>
+<footer><h2>THE WIZARDING WORLD</h2><p>“It is our choices that show what we truly are.”</p><br><p>Unofficial fan-made educational project.</p><p>Not affiliated with or endorsed by Warner Bros. or the Harry Potter franchise owners.</p><p>© 2026 The Wizarding World</p><br><a href="#home">Back to the Great Hall ↑</a></footer>
+</body></html>
